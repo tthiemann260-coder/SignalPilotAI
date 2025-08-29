@@ -1,0 +1,2 @@
+# SignalPilotAI
+Trading App
